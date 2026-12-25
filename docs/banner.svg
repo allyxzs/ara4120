@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#451a03"/></linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.92">
+    <ellipse cx="1005" cy="165" rx="105" ry="72"/>
+    <circle cx="935" cy="88" r="34"/><circle cx="1025" cy="78" r="38"/>
+    <circle cx="935" cy="88" r="16" fill="#f5c2a0"/><circle cx="1025" cy="78" r="18" fill="#f5c2a0"/>
+    <circle cx="965" cy="150" r="9" fill="#451a03"/><ellipse cx="905" cy="180" rx="14" ry="9" fill="#f5c2a0"/>
+    <path d="M1105 205 Q1165 235 1145 270" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="135" font-family="sans-serif" font-size="58" font-weight="700" fill="#ffffff">ARA 4120 · Planner · Pet Rodents</text>
+  <text x="72" y="195" font-family="sans-serif" font-size="30" fill="#ffedd5">Crystal core · local-first · EN/PT/ES</text>
+</svg>
