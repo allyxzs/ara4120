@@ -1,0 +1,7 @@
+name: ara4120
+version: 1.0.0
+description: ARA 4120 Planner Pet Rodents pet care agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
